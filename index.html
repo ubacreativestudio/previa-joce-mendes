@@ -105,8 +105,16 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 .foot a{color:var(--cream)}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;background:#1faa55;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 @media(max-width:900px){
- .hero-grid,.split{grid-template-columns:1fr}
- .portrait{order:-1;width:min(300px,84%)}
+ .hero{padding:48px 0 56px}
+ .hero-grid{display:flex;flex-direction:column;gap:0}
+ .hero-copy{display:contents}
+ .hero .eyebrow{order:1}
+ .hero h1{order:2}
+ .portrait{order:3;width:min(300px,84%);margin:30px auto 6px}
+ .hero .sub{order:4;margin-top:24px}
+ .hero .quote{order:5}
+ .hero-ctas{order:6}
+ .split{grid-template-columns:1fr}
  .portrait-frame::before{inset:-10px 10px 10px -10px}
  .cards,.works{grid-template-columns:1fr}
  .stats-grid{grid-template-columns:repeat(2,1fr)}
@@ -123,7 +131,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 </div></header>
 
 <div class="hero"><div class="wrap hero-grid">
-<div>
+<div class="hero-copy">
 <p class="eyebrow">Atriz · Diretora · Professora amazonense</p>
 <h1>A cena começa<br>antes da <em>primeira fala.</em></h1>
 <p class="sub">Joce Mendes celebra <strong>30 anos de carreira artística em 2026</strong> e abre a mentoria individual <strong>Atuação Sensorial</strong> — um trabalho de escuta, respiração e percepção corporal para atores de teatro, cinema e televisão.</p>
